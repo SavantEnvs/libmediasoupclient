@@ -1,0 +1,9 @@
+project: savantenvs/libmediasoupclient
+target: fuzz_scalability_mode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_scalability_mode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scalability_mode
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+{"mid":"0","codecs":[{"mimeType":"audio/opus","payloadType":111,"clockRate":48000,"channels":2,"parameters":{"useinbandfec":1},"rtcpFeedback":[]}],"headerExtensions":[],"encodings":[{"ssrc":1234}],"rtcp":{"cname":"abc"}}

@@ -1,0 +1,1 @@
+	{"mimeType": "audio/opus", "kind": "audio", "clockRate": 48000, "preferredPayloadType": 100, "channels": 2, "rtcpFeedback": [], "parameters": {"useinbandfec": 1}}

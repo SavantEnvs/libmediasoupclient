@@ -1,0 +1,9 @@
+project: savantenvs/libmediasoupclient
+target: fuzz_ortc_validate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ortc_validate/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ortc_validate
+    libfuzzer: true
+    timeout: 5
